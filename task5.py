@@ -26,14 +26,6 @@ def analyze_sales(n:list)->list:
     return yangi
 
 
-        
-    
-        
-        
-        
-        
-    
-
 sales = [
  ("Ali", 120),
  ("Vali", 250),
